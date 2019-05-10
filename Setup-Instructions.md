@@ -1,7 +1,7 @@
 
 Using Apache Tomcat as the Web container
 
-Setup Instructions:
+### Setup Instructions:
 
 1. Clone repo:
 2. In Eclipse, create a new Gradle project (get the eclipse gradle plugin if you haven't -- you may have to switch to a newish version of Eclipse)
@@ -12,3 +12,14 @@ Setup Instructions:
 7. Set Server --> Tomcat v9.0 Server at localhost.
 
 8. Run as --> Run on Server
+
+
+### Database:
+A MySQL database server needs to be set up to see the database functionality (no mock-up exists atm)
+
+
+### Known project caveats:
+When ever you run the gradle script, you need to re-set Project Properties --> Targeted run times --> Tomcat 9.0
+
+
+
