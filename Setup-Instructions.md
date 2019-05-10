@@ -17,7 +17,7 @@ Using Apache Tomcat as the Web container
 ### Database:
 A MySQL database server needs to be set up to see the database functionality (no mock-up exists atm)
 
-Todo: SQL script to CREATE a local database for development.
+Todo: SQL script to CREATE a local database for development purposes.
 
 ### Known project caveats:
 When ever you run the gradle script, you need to re-set Project Properties --> Targeted run times --> Tomcat 9.0
